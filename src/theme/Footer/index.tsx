@@ -64,7 +64,7 @@ const buildFooterLinks = (locale: Locale) => {
 		community: [
 			{ label: "Blog", href: `${caretTeam}/blog` },
 			{ label: "YouTube", href: "https://www.youtube.com/@careti-ai" },
-			{ label: "Discord", href: "https://discord.gg/K3mU3EEvWm" },
+			{ label: "Discord", href: "https://careti.ai/discord" },
 			{ label: "GitHub", href: "https://github.com/caretive-ai/project-careti" },
 		],
 		company: [
